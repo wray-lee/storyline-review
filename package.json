@@ -1,0 +1,22 @@
+{
+  "name": "storyline-review",
+  "version": "1.0.0",
+  "description": "Read-only review of whether a paper draft or slide deck carries its storyline across four structural checks",
+  "bin": {
+    "storyline-review": "./install.js"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "files": [
+    "install.js",
+    "install.ts",
+    "tsconfig.json",
+    "SKILL.md"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.3"
+  },
+  "license": "MIT"
+}

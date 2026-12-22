@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 444" width="100%" height="100%">
+  <defs>
+    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="0.8" fill="#27272a" />
+    </pattern>
+  </defs>
+
+  <style>
+    .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .h2 { font-size: 13.5px; font-weight: 600; fill: #fafafa; }
+    .body { font-size: 11px; font-weight: 400; fill: #a1a1aa; }
+    .num { font-size: 11px; font-weight: 600; fill: #a1a1aa; }
+    .pill { font-size: 10px; font-weight: 500; fill: #d4d4d8; }
+  </style>
+
+  <!-- Canvas -->
+  <rect width="900" height="444" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1" />
+  <rect x="1" y="1" width="898" height="442" rx="11" fill="url(#dot-grid)" opacity="0.65" />
+
+  <!-- Top Bar -->
+  <g transform="translate(36, 22)">
+    <rect width="828" height="36" rx="8" fill="#141418" stroke="#27272a" stroke-width="1" />
+    <text x="16" y="22" class="mono" font-size="11.5" fill="#818cf8">$</text>
+    <text x="32" y="22" class="mono" font-size="11.5" fill="#fafafa">/storyline-review  [draft or deck + storyline]</text>
+    <rect x="646" y="7" width="170" height="22" rx="4" fill="#09090b" stroke="#27272a" stroke-width="1" />
+    <text x="731" y="21" class="mono pill" fill="#a1a1aa" text-anchor="middle">read-only review</text>
+  </g>
+
+  <!-- Spine -->
+  <line x1="60" y1="74" x2="60" y2="386" stroke="#27272a" stroke-width="1.5" />
+
+  <!-- 01 -->
+  <g transform="translate(36, 74)">
+    <circle cx="24" cy="37" r="13" fill="#141418" stroke="#3f3f46" stroke-width="1.2" />
+    <text x="24" y="41" class="mono num" fill="#38bdf8" text-anchor="middle">01</text>
+    <rect x="56" y="0" width="772" height="74" rx="8" fill="#141418" stroke="#27272a" stroke-width="1" />
+    <text x="76" y="25" class="sans h2">Load Material &amp; Storyline</text>
+    <rect x="646" y="12" width="166" height="22" rx="4" fill="#09090b" stroke="#27272a" stroke-width="1" />
+    <text x="729" y="26" class="mono pill" text-anchor="middle">compiled reading order</text>
+    <text x="76" y="45" class="sans body">Follow LaTeX <tspan class="mono" fill="#d4d4d8">\input{}</tspan>, Markdown sections, PDF/DOCX text, or main PPTX slides.</text>
+    <text x="76" y="61" class="sans body" fill="#71717a">Use author storyline (or mark inferred); note version and divergence gaps.</text>
+  </g>
+
+  <!-- 02 -->
+  <g transform="translate(36, 160)">
+    <circle cx="24" cy="37" r="13" fill="#141418" stroke="#3f3f46" stroke-width="1.2" />
+    <text x="24" y="41" class="mono num" fill="#818cf8" text-anchor="middle">02</text>
+    <rect x="56" y="0" width="772" height="74" rx="8" fill="#18181b" stroke="#3f3f46" stroke-width="1" />
+    <rect x="56" y="10" width="2.5" height="54" rx="1.25" fill="#818cf8" />
+    <text x="76" y="25" class="sans h2">Audit Topic-Sentence Chain &amp; Cross-References</text>
+    <rect x="646" y="12" width="166" height="22" rx="4" fill="#09090b" stroke="#27272a" stroke-width="1" />
+    <text x="729" y="26" class="mono pill" text-anchor="middle">checks 1 &amp; 2</text>
+    <text x="76" y="45" class="sans body">Read topic sentences only to spot missing links, contradictions &amp; buried claims.</text>
+    <text x="76" y="61" class="sans body" fill="#71717a">Verify every claim cites evidence and every LaTeX figure panel is cited in text.</text>
+  </g>
+
+  <!-- 03 -->
+  <g transform="translate(36, 246)">
+    <circle cx="24" cy="37" r="13" fill="#141418" stroke="#3f3f46" stroke-width="1.2" />
+    <text x="24" y="41" class="mono num" text-anchor="middle">03</text>
+    <rect x="56" y="0" width="772" height="74" rx="8" fill="#141418" stroke="#27272a" stroke-width="1" />
+    <text x="76" y="25" class="sans h2">Check Pending Branches &amp; Side Branches</text>
+    <rect x="646" y="12" width="166" height="22" rx="4" fill="#09090b" stroke="#27272a" stroke-width="1" />
+    <text x="729" y="26" class="mono pill" text-anchor="middle">checks 3 &amp; 4</text>
+    <text x="76" y="45" class="sans body">Require clear answers per pending outcome across body + declared branch sidecar.</text>
+    <text x="76" y="61" class="sans body" fill="#71717a">Flag unlinked sections, method details inside results, and redundant extensions.</text>
+  </g>
+
+  <!-- 04 -->
+  <g transform="translate(36, 332)">
+    <circle cx="24" cy="37" r="13" fill="#141418" stroke="#34d399" stroke-width="1.2" />
+    <text x="24" y="41" class="mono num" fill="#34d399" text-anchor="middle">04</text>
+    <rect x="56" y="0" width="772" height="74" rx="8" fill="#141418" stroke="#27272a" stroke-width="1" />
+    <rect x="56" y="10" width="2.5" height="54" rx="1.25" fill="#34d399" />
+    <text x="76" y="25" class="sans h2">Emit Ordered Break Table &amp; First Repair</text>
+    <rect x="646" y="12" width="166" height="22" rx="4" fill="#09090b" stroke="#27272a" stroke-width="1" />
+    <text x="729" y="26" class="mono pill" fill="#34d399" text-anchor="middle">exact quotes only</text>
+    <text x="76" y="45" class="sans body">Output header, single impact-ordered table, verdict, and the #1 repair to make first.</text>
+    <text x="76" y="61" class="sans body" fill="#71717a">In paper-review briefs, acts as a standalone dimension returning the table only.</text>
+  </g>
+</svg>
